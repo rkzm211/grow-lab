@@ -391,28 +391,6 @@ button { font: inherit; cursor: pointer; }
 .plan-price b { font-family: var(--font-en); font-size: clamp(44px, 4.4vw, 60px); font-weight: 600; letter-spacing: -.02em; line-height: 1; }
 .plan-price .won { font-size: 20px; font-weight: 700; }
 .plan-vat { margin-top: 8px; font-size: 13px; color: var(--muted); }
-.plan-volume { margin-top: 28px; padding: 18px 20px; border-radius: 16px; background: var(--paper); }
-.pv-head { display: flex; justify-content: space-between; align-items: baseline; font-size: 14px; font-weight: 600; color: var(--muted); }
-.pv-head b { font-size: 16px; font-weight: 800; color: var(--ink); }
-.pv-bar { display: flex; gap: 3px; height: 12px; margin-top: 12px; border-radius: 999px; background: #E3E9EE; overflow: hidden; }
-.pv-bar i { width: var(--w); height: 100%; transform-origin: left; }
-.pv-bar i:first-child { border-radius: 999px 0 0 999px; }
-.pv-bar i:last-child { border-radius: 0 999px 999px 0; }
-.pv-bar .blog { background: #0E7A5C; }
-.pv-bar .place { background: #2FA836; }
-.pv-bar .insta { background: #8BDB3E; }
-.pv-legend { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 10px; font-size: 12.5px; color: var(--muted); }
-.pv-legend span::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; background: currentColor; vertical-align: 1px; }
-.pv-legend .blog::before { background: #0E7A5C; }
-.pv-legend .place::before { background: #2FA836; }
-.pv-legend .insta::before { background: #8BDB3E; }
-.plan.featured .plan-volume { background: rgba(255, 255, 255, .07); }
-.plan.featured .pv-head { color: rgba(255, 255, 255, .6); }
-.plan.featured .pv-head b { color: var(--lime); }
-.plan.featured .pv-bar { background: rgba(255, 255, 255, .12); }
-.plan.featured .pv-legend { color: rgba(255, 255, 255, .6); }
-.plan-list .sub.em { color: var(--lime); font-weight: 700; }
-.plans-note { margin-top: 20px; font-size: 14px; color: var(--muted); }
 .plan-list { margin-top: 30px; padding-top: 26px; border-top: 1px solid var(--line); display: grid; gap: 12px; }
 .plan-list li { display: flex; align-items: center; gap: 12px; font-size: 16px; color: var(--ink); font-weight: 500; }
 .plan-list li svg { width: 20px; height: 20px; flex: none; color: var(--green); }
@@ -431,6 +409,20 @@ button { font: inherit; cursor: pointer; }
 .plan.featured .plan-list li svg { color: var(--lime); }
 .plan-badge { position: absolute; top: clamp(32px, 3.5vw, 48px); right: clamp(32px, 3.5vw, 48px); padding: 6px 12px; border-radius: 999px; background: var(--grad); color: #fff; font-size: 12px; font-weight: 700; }
 
+.plan.single { display: grid; grid-template-columns: 1fr 1.05fr; gap: clamp(36px, 5vw, 80px); padding: clamp(36px, 4.5vw, 64px); }
+.plan.single:hover { transform: none; }
+.plan-main { display: flex; flex-direction: column; }
+.plan-main .plan-desc { min-height: 0; max-width: 440px; }
+.plan-main .plan-vat { margin-bottom: 36px; }
+.plan-main .btn { margin-top: auto; }
+.plan-inc { padding-left: clamp(0px, 4vw, 64px); border-left: 1px solid rgba(255, 255, 255, .14); }
+.plan-inc h4 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: .02em; color: rgba(255, 255, 255, .6); }
+.inc-list { margin-top: 18px; display: grid; }
+.inc-list li { display: flex; gap: 14px; padding: 16px 0; border-bottom: 1px solid rgba(255, 255, 255, .1); }
+.inc-list li:last-child { border-bottom: 0; }
+.inc-list svg { width: 22px; height: 22px; flex: none; margin-top: 3px; color: var(--lime); }
+.inc-list b { display: block; font-size: 17px; font-weight: 700; color: #fff; letter-spacing: -.01em; }
+.inc-list span { display: block; margin-top: 2px; font-size: 14.5px; color: rgba(255, 255, 255, .6); }
 .notice { margin-top: 40px; padding: 28px 32px; border-radius: 20px; background: var(--white); border: 1px solid var(--line); }
 .notice h3 { font-size: 15px; font-weight: 700; color: var(--ink); }
 .notice ul { margin-top: 12px; display: grid; gap: 6px; }
@@ -495,17 +487,6 @@ button { font: inherit; cursor: pointer; }
 .svc-row .checks li { display: flex; gap: 10px; font-size: 16px; color: var(--ink); font-weight: 500; }
 .svc-row .checks svg { width: 20px; height: 20px; flex: none; margin-top: 4px; color: var(--green); }
 
-.compare { width: 100%; border-collapse: collapse; margin-top: 56px; background: var(--white); border-radius: 20px; overflow: hidden; }
-.compare th, .compare td { padding: 18px 24px; border-bottom: 1px solid var(--line); font-size: 15.5px; text-align: center; }
-.compare th:first-child, .compare td:first-child { text-align: left; color: var(--ink); font-weight: 600; }
-.compare thead th { background: var(--navy-950); color: #fff; font-weight: 700; font-size: 15px; }
-.compare thead th:first-child { color: rgba(255, 255, 255, .7); }
-.compare thead th:last-child { background: var(--navy-800); }
-.compare .y { color: var(--green); font-weight: 700; }
-.compare .v { color: var(--text); }
-.compare .v.em { color: var(--teal); font-weight: 700; }
-.compare tr.hl td, .compare tr.hl th { background: #F2FAF3; }
-.compare .n { color: #B6BFCA; }
 
 /* ---------- Contact ---------- */
 .contact-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: 24px; }
@@ -622,7 +603,9 @@ button { font: inherit; cursor: pointer; }
   .director-name { left: -8px; bottom: 22%; }
   .d-tags .t1 { left: -2%; }
   .d-tags .t2 { right: -2%; }
-  .plans, .channel-roles { grid-template-columns: 1fr; }
+  .plans, .channel-roles, .plan.single { grid-template-columns: 1fr; }
+  .plan-inc { padding-left: 0; border-left: 0; padding-top: 28px; border-top: 1px solid rgba(255, 255, 255, .14); }
+  .plan-main .btn { margin-top: 0; }
   .profile-photo { max-width: 420px; }
   .growth { opacity: .4; }
   .page-hero-line { width: 100%; opacity: .45; }
@@ -644,7 +627,6 @@ button { font: inherit; cursor: pointer; }
   .map-card { grid-template-columns: 1fr; padding: 28px 24px; }
   .info-table th { width: 96px; }
   .info-table th, .info-table td { padding: 18px 4px; font-size: 15px; }
-  .compare th, .compare td { padding: 14px 10px; font-size: 14px; }
   .cta-actions, .cta-actions .btn { width: 100%; }
   .footer-nav { gap: 22px; }
   .quick { right: 16px; bottom: 16px; }
