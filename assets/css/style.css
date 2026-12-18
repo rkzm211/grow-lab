@@ -413,7 +413,10 @@ button { font: inherit; cursor: pointer; }
 .plan.single:hover { transform: none; }
 .plan-main { display: flex; flex-direction: column; }
 .plan-main .plan-desc { min-height: 0; max-width: 440px; }
-.plan-main .plan-vat { margin-bottom: 36px; }
+.plan-main .plan-vat { margin-bottom: 0; }
+.plan-addon { align-self: flex-start; display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 18px 0 36px; padding: 10px 16px; border-radius: 12px; background: rgba(255, 255, 255, .07); border: 1px solid rgba(255, 255, 255, .14); font-size: 15px; font-weight: 700; color: #fff; }
+.plan-addon span { color: var(--lime); }
+.plan-addon small { font-size: 12.5px; font-weight: 500; color: rgba(255, 255, 255, .55); }
 .plan-main .btn { margin-top: auto; }
 .plan-inc { padding-left: clamp(0px, 4vw, 64px); border-left: 1px solid rgba(255, 255, 255, .14); }
 .plan-inc h4 { margin: 0; font-size: 15px; font-weight: 700; letter-spacing: .02em; color: rgba(255, 255, 255, .6); }

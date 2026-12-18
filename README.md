@@ -12,7 +12,7 @@
 ## 자주 바꾸는 것
 - 카카오톡 링크: 모든 html 파일의 `https://open.kakao.com/o/s9Bw11ai`
 - 이메일: 모든 html 파일의 `rkzm211@naver.com`
-- 요금: `index.html`과 `services.html`의 `390,000` / `890,000`
+- 요금: `index.html`과 `services.html` 플랜 카드의 월 `390,000`과 추가 포스팅 `50,000`
 - 머리글과 바닥글(사업자 정보)은 4개 페이지에 똑같이 들어 있으니 함께 수정
 
 ## 로컬에서 보기
