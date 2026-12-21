@@ -84,9 +84,9 @@
   var svg = hero.querySelector('.growth');
   var nodes = Array.prototype.slice.call(hero.querySelectorAll('.g-node'));
 
-  // 0~1000 × 0~600 좌표계의 노드 위치 (검색 → 블로그 → 플레이스 → 인스타그램 → 문의)
-  var P = [[-20, 590], [175, 548], [430, 468], [640, 340], [800, 214], [935, 86]];
-  var NODE_INDEX = [1, 2, 3, 4, 5];
+  // 0~1000 × 0~600 좌표계의 노드 위치 (검색 → 블로그 → 플레이스 → 문의)
+  var P = [[-20, 590], [190, 545], [470, 445], [730, 290], [935, 86]];
+  var NODE_INDEX = [1, 2, 3, 4];
 
   nodes.forEach(function (n, i) {
     var p = P[NODE_INDEX[i]];
